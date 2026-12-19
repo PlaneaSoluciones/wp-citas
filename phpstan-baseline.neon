@@ -1,30 +1,6 @@
 parameters:
 	ignoreErrors:
 		-
-			message: '#^Return type \(void\) of method VR_Frases_Widget\:\:form\(\) should be compatible with return type \(string\|null\) of method WP_Widget\<array\<string, mixed\>\>\:\:form\(\)$#'
-			identifier: method.childReturnType
-			count: 1
-			path: admin/class-vr-frases-widget.php
-
-		-
-			message: '#^Parameter \#1 \$text of function esc_attr expects string, int given\.$#'
-			identifier: argument.type
-			count: 1
-			path: admin/vr-frases-autores.php
-
-		-
-			message: '#^Parameter \#1 \$text of function esc_attr expects string, int\<1, max\> given\.$#'
-			identifier: argument.type
-			count: 1
-			path: admin/vr-frases-autores.php
-
-		-
-			message: '#^Parameter \#1 \$text of function esc_html expects string, int given\.$#'
-			identifier: argument.type
-			count: 1
-			path: admin/vr-frases-autores.php
-
-		-
 			message: '#^Unreachable statement \- code above always terminates\.$#'
 			identifier: deadCode.unreachable
 			count: 5
@@ -34,18 +10,6 @@ parameters:
 			message: '#^Call to function is_numeric\(\) with int\<1, max\> will always evaluate to true\.$#'
 			identifier: function.alreadyNarrowedType
 			count: 2
-			path: admin/vr-frases-frases.php
-
-		-
-			message: '#^Parameter \#1 \$text of function esc_attr expects string, int\<1, max\> given\.$#'
-			identifier: argument.type
-			count: 1
-			path: admin/vr-frases-frases.php
-
-		-
-			message: '#^Parameter \#1 \$text of function esc_html expects string, int\<1, max\> given\.$#'
-			identifier: argument.type
-			count: 1
 			path: admin/vr-frases-frases.php
 
 		-
@@ -92,30 +56,6 @@ parameters:
 
 		-
 			message: '#^Parameter \#1 \$string of function strlen expects string, int\<2, max\> given\.$#'
-			identifier: argument.type
-			count: 1
-			path: admin/vr-frases-functions-filters.php
-
-		-
-			message: '#^Parameter \#1 \$text of function esc_attr expects string, int\<1, max\> given\.$#'
-			identifier: argument.type
-			count: 3
-			path: admin/vr-frases-functions-filters.php
-
-		-
-			message: '#^Parameter \#1 \$text of function esc_html expects string, int given\.$#'
-			identifier: argument.type
-			count: 2
-			path: admin/vr-frases-functions-filters.php
-
-		-
-			message: '#^Parameter \#1 \$text of function esc_html expects string, int\<1, max\> given\.$#'
-			identifier: argument.type
-			count: 1
-			path: admin/vr-frases-functions-filters.php
-
-		-
-			message: '#^Parameter \#1 \$text of function esc_js expects string, int\<2, max\> given\.$#'
 			identifier: argument.type
 			count: 1
 			path: admin/vr-frases-functions-filters.php
@@ -175,24 +115,6 @@ parameters:
 			path: admin/vr-frases-template.php
 
 		-
-			message: '#^Parameter \#1 \$text of function esc_attr expects string, int given\.$#'
-			identifier: argument.type
-			count: 2
-			path: admin/vr-frases-template.php
-
-		-
-			message: '#^Parameter \#1 \$text of function esc_attr expects string, int\<1, max\> given\.$#'
-			identifier: argument.type
-			count: 1
-			path: admin/vr-frases-template.php
-
-		-
-			message: '#^Parameter \#1 \$text of function esc_js expects string, int\<2, max\> given\.$#'
-			identifier: argument.type
-			count: 2
-			path: admin/vr-frases-template.php
-
-		-
 			message: '#^Parameter \#2 \$num_inputs of function vr_frases_search_form expects string, int given\.$#'
 			identifier: argument.type
 			count: 1
@@ -217,22 +139,10 @@ parameters:
 			path: includes/vr-frases-activation.php
 
 		-
-			message: '#^If condition is always true\.$#'
-			identifier: if.alwaysTrue
-			count: 1
-			path: includes/vr-frases-activation.php
-
-		-
 			message: '#^If condition is always false\.$#'
 			identifier: if.alwaysFalse
 			count: 3
 			path: includes/vr-frases-database.php
-
-		-
-			message: '#^Parameter \#3 \$args of function register_setting expects array\{type\?\: string, label\?\: string, description\?\: string, sanitize_callback\?\: callable\(\)\: mixed, show_in_rest\?\: array\|bool, default\?\: mixed\}, ''vr_frases_options…'' given\.$#'
-			identifier: argument.type
-			count: 1
-			path: includes/vr-frases-loader.php
 
 		-
 			message: '#^Constant VR_FRASES_PLUGIN_BASENAME not found\.$#'
