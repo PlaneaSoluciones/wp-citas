@@ -11,8 +11,9 @@ Plugin de WordPress **WP Citas** para gestionar y mostrar frases/citas con autor
 ```bash
 composer install          # dependencias de desarrollo y hook (core.hooksPath .githooks)
 composer lint             # PHPCS (WordPress Coding Standards, sin warnings)
-composer fix              # phpcbf
-vendor/bin/phpstan analyse --memory-limit=768M   # level 5, phpVersion 80200
+composer lint:fix         # phpcbf
+composer analyse          # PHPStan level 5, phpVersion 80200
+composer check            # lint + analyse
 ```
 
 PHP puro sin compilación. Los assets JS/CSS están en `assets/js/` y `assets/css/` (no en `scripts/` ni `css/`).
@@ -91,6 +92,6 @@ Versión en la cabecera `* Version:` de `vr-frases.php`, `VR_FRASES_VERSION` y `
 
 ## Pendientes
 
-- PHPStan: 60 errores heredados en `phpstan-baseline.neon` (tipos en `esc_*`, código inalcanzable, `DOING_AJAX`, constantes no detectadas, `register_setting` con args en formato antiguo). Ir eliminándolos del baseline al tocar cada fichero.
+- PHPStan: 40 errores heredados en `phpstan-baseline.neon` (tipos en `esc_*`, código inalcanzable, `DOING_AJAX`, constantes no detectadas, `register_setting` con args en formato antiguo). Ir eliminándolos del baseline al tocar cada fichero.
 - Sin página en BookStack.
 - PHPCS 4 (`squizlabs/php_codesniffer` 4.x) no se puede instalar mientras WPCS 3.x exija `squizlabs/php_codesniffer ^3.13`: subir ambos cuando salga una WPCS compatible con PHPCS 4.
